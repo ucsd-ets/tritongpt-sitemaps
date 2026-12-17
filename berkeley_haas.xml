@@ -21,7 +21,7 @@
 <url><loc>https://haas.berkeley.edu/about/leading-at-the-edge/</loc></url>
 <url><loc>https://haas.berkeley.edu/about/the-haas-difference/</loc></url>
 <url><loc>https://haas.berkeley.edu/about/the-haas-difference/ai/</loc></url>
-<url><loc>https://haas.berkeley.edu/about/the-haas-difference/ai/graduate-certificate/</loc></url>
+<url><loc>https://haas.berkeley.edu/about/the-haas-difference/ai/leadership-certificate/</loc></url>
 <url><loc>https://haas.berkeley.edu/about/the-haas-difference/diversity/</loc></url>
 <url><loc>https://haas.berkeley.edu/about/the-haas-difference/entrepreneurship/</loc></url>
 <url><loc>https://haas.berkeley.edu/about/the-haas-difference/location/</loc></url>
@@ -167,6 +167,7 @@
 <url><loc>https://haas.berkeley.edu/ai-living-lab/events/</loc></url>
 <url><loc>https://haas.berkeley.edu/ai-living-lab/for-students/</loc></url>
 <url><loc>https://haas.berkeley.edu/ai-living-lab/research/</loc></url>
+<url><loc>https://haas.berkeley.edu/ai-living-lab/research/research-grant-program/</loc></url>
 <url><loc>https://haas.berkeley.edu/ai-living-lab/research/resources/</loc></url>
 <url><loc>https://haas.berkeley.edu/alumni/</loc></url>
 <url><loc>https://haas.berkeley.edu/alumni/alumni-network/</loc></url>
@@ -4760,6 +4761,9 @@
 <url><loc>https://haas.berkeley.edu/ibsi/research/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/access-to-business-credit-migrante/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/age-and-gender-distortion-in-online-media-and-large-language-models/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/ai-and-selection-decisions-in-the-state-hiring-procurement-and-tax-audits/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/ai-beliefs-and-job-search/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/ai-codified-knowledge-and-growth-at-the-resource-frontier/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/ai-doesnt-reduce-work-it-intensifies-it/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/ai-enhanced-public-procurement-sme-access-and-buyer-targeting-in-chile/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/ai-for-fintech-borrowers-no-credit-history/</loc></url>
@@ -4783,6 +4787,7 @@
 <url><loc>https://haas.berkeley.edu/ibsi/research/case-study-of-a-unionized-esop-pavement-recycling-systems/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/code-is-law-but-who-writes-the-code-the-political-economy-of-automated-compliance/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/confidence-calibration-in-large-language-models/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/consumer-price-search-in-the-ai-era/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/corporate-emissions-target-announcements-credibility-and-market-reaction/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/cross-border-spillover-sustainability-reporting/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/decentralized-capital-allocation-evaluating-the-economic-efficiency-of-dao-based-public-goods-funding/</loc></url>
@@ -4817,10 +4822,12 @@
 <url><loc>https://haas.berkeley.edu/ibsi/research/how-government-procurement-shapes-corporate-climate-disclosures-commitments-and-actions/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/how-managers-can-use-purchaser-performance-information-to-improve-procurement-efficiency/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/how-regulatory-uncertainty-shapes-entrepreneurial-dynamics-evidence-from-the-blockchain-and-digital-asset-ecosystem/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/humans-generative-ai-and-disparities-in-access-to-employment/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/improving-human-sequential-decision-making-with-reinforcement-learning/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/in-situ-upgrading-or-population-relocation-direct-impacts-and-spatial-spillovers-of-slum-housing-policies/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/industry-climate-alliances/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/inefficient-automation/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/information-frictions-legal-intermediaries-and-ai-in-dispute-resolution/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/instant-loans-can-lift-subjective-well-being-a-randomized-evaluation-of-digital-credit-in-nigeria/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/intersectional-peer-effects-at-work-the-effect-of-white-coworkers-on-black-womens-careers/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/leadership-training-for-youth-10-year-follow-up/</loc></url>
@@ -4832,6 +4839,7 @@
 <url><loc>https://haas.berkeley.edu/ibsi/research/making-entrepreneurs-long-term-returns/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/making-entrepreneurs/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/material-esg-alpha-a-fundamentals-based-perspective/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/measuring-negotiation-behavior-from-transcripts-with-imperfect-raters-experimental-evidence-from-entrepreneurship-training/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/mortality-from-nestles-marketing-of-infant-formula-in-low-and-middle-income-countries/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/motivation-behind-corporate-esg/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/new-players-in-fintech-markets/</loc></url>
@@ -4840,6 +4848,7 @@
 <url><loc>https://haas.berkeley.edu/ibsi/research/now-women-do-ask-a-call-to-update-beliefs-about-the-gender-pay-gap/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/online-images-amplify-gender-bias/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/open-data-and-open-access-to-infrastructure-public-policies-to-enable-financial-innovation-competition-and-inclusion-in-latin-america/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/overconfidence-in-humans-and-machines/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/overprecision-thinking-systems/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/partnership-with-mental-health-services-oversight-accountability-commission/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/physician-incentives-and-the-use-of-paid-sick-leave-in-chile/</loc></url>
@@ -4863,9 +4872,11 @@
 <url><loc>https://haas.berkeley.edu/ibsi/research/the-medium-matters-medical-decision-making-in-telemedicine-versus-in-person-care/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/the-mitigating-effect-of-desiring-status-on-backlash-against-ambitious-women/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/the-real-effects-of-supply-chain-transparency-regulation-evidence-from-section-1502-of-the-dodd-frank-act/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/the-self-aspect-complexity-tool/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/the-uneven-impact-of-gen-ai/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/the-value-of-organizational-learning-technologies/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/the-welfare-benefits-of-pay-as-you-go-financing/</loc></url>
+<url><loc>https://haas.berkeley.edu/ibsi/research/training-machines-to-explore/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/trust-and-saving-in-financial-institutions-by-the-poor/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/unblocking-paths-to-shared-prosperity-with-blockchain-stablecoins-for-good/</loc></url>
 <url><loc>https://haas.berkeley.edu/ibsi/research/using-diagnosis-conditional-incentives-to-improve-malaria-treatment/</loc></url>
