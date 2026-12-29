@@ -4,8 +4,8 @@ SITEMAP GENERATION FAILURES:
 
 Domain: https://www.law.berkeley.edu
   Old URL count: 8932
-  New URL count: 14067
-  Difference: 5135 (57.5%)
+  New URL count: 14072
+  Difference: 5140 (57.5%)
   Threshold: 50%
 
 Domain: https://begin.berkeley.edu
